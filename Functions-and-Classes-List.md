@@ -29,15 +29,3 @@
 | format_log_action(act, sym, qty) | formats info for logging |
 | log(log_data) | writes log data to file |
 
-| nasdaq_assets() | creates a list of all avilabel assets on NASDAQ |
-| exchange_lst() | returns a list of stock exchanges|
-| stock_position(sym) | takes str sym (needs to stock symbol)|
-| owned_stock_qty(sym) | returns quantity of owned of a stock sym (str) |
-| current_price(sym) | returns the current price of given symbol (str) |
-| owned_stocks() | returns a list of owned stocks |
-| reformat_position(position) | reformat position to be float values |
-| stock_today_plpc(sym) | stock today's profit/loss percent |
-| stock_plpc(sym) | stock sym (str) Unrealized profit/loss percentage |
-| sell_list(lst) | takes a list of symbols (str) and|
-| format_log_action(act, sym, qty) | formats info for logging |
-| log(log_data) | writes log data to file |
