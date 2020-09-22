@@ -1,5 +1,3 @@
-# History and backstory 
-
 I was intrested in using the alpaca trade api for building quantitative paper trading. 
 The project [paper-trader](https://github.com/AxelGard/paper-trader).<br>
 However after working on this for alomst a year (of and ond agian) I relized that I had alomst build a small libray for using the alpca api.
