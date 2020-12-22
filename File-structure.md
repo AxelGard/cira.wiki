@@ -1,13 +1,20 @@
 ```bash
 cira
 ├── cira
-│   ├── __init__.py # main def 
-│   └── logging.py # functions for logging actions 
+│   ├── alpaca.py
+│   ├── config.py
+│   ├── exchange.py
+│   ├── __init__.py
+│   ├── logging.py
+│   ├── portfolio.py
+│   ├── stock.py
+│   └── util.py
 ├── LICENSE.txt
 ├── MANIFEST.in
 ├── README.md
 ├── requirements.txt
 ├── setup.py
+├── temp.py
 └── tests
-    └── test_cira.py # some basic tests 
+    └── test_cira.py
 ```
