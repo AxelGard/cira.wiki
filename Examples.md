@@ -22,7 +22,7 @@ You need to keep your api key in a **json file**. Cira needs the **path** to the
 then you can start using the lib
 ```python
 import cira
-cira.KEY_FILE = "../mypath/key.json"
+cira.alpaca.KEY_FILE = "../mypath/key.json"
 stock = cira.Stock("TSLA")
 stock.buy(1)
 stock.sell(1)
