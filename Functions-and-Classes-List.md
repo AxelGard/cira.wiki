@@ -1,7 +1,7 @@
 
 ## Class Portfolio
 
-| def | doc str|
+| def & atr | doc str|
 |----------|--------|
 |  __init__(self) |self.equity = 0|
 |  orders | returns a list of all open orders with all defult args |
@@ -14,7 +14,7 @@
 
 ## Class Exchange
 
-| def | doc str|
+| def & atr | doc str|
 |----------|--------|
 | __init__() |self.name = ""|
 | is_open | returns if the exchange is open |
@@ -24,7 +24,7 @@
 
 ## Class Stock 
 
-| def | doc str|
+| def & atr | doc str|
 |----------|--------|
 |     __init__(self, symbol) | make object |
 |     price | returns the current price of given symbol (str) |
@@ -62,7 +62,7 @@
 
 ## Alpaca
 
-| def | doc str|
+| def & atr | doc str|
 |----------|--------|
 | authentication_header() | get's key and returns the key in JSON format |
 | api() | returns object for API |
@@ -70,7 +70,7 @@
 
 ## Config 
 
-| def | doc str|
+| def & atr | doc str|
 |----------|--------|
 | var IS_LOGGING | logging (bool) |
 | var LOG_FILE | path for file to save (str) | 
@@ -78,6 +78,6 @@
 
 
 ## Util 
-| def | doc str|
+| def & atr | doc str|
 |----------|--------|
 | reformat_position(position) | reformat position to be float values |
