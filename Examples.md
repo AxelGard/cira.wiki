@@ -9,7 +9,7 @@ pip install cira
 ```
 
 ### Usage
-Becose the alpca trade API need a key. <br> 
+Because the alpca trade API needs a key. <br> 
 You need to keep your api key in a **json file**. Cira needs the **path** to the file.
 
 **key.json**
@@ -29,6 +29,8 @@ stock.sell(1)
 ```
 
 ## simple index fund 
+
+This index fund will just buy at random and sell at random thus putting your eggs in multiple baskets. This method will end up following the market pretty well. But it can be improved on, quite a lot.  
 
 ```python
 import cira
