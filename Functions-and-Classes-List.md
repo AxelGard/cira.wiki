@@ -3,7 +3,7 @@
 
 | def & atr | doc str|
 |----------|--------|
-|  __init__(self) |self.equity = 0|
+|  __init__(self) |constructur|
 |  orders | returns a list of all open orders with all defult args |
 |  position | create a list of all owned position |
 |  owned_stock_qty(self, stock) | returns quantity of owned of a stock Stock (obj) |
