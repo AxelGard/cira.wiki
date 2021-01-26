@@ -30,7 +30,7 @@ stock.sell(1)
 
 ## simple index fund 
 
-This index fund will just buy at random and sell at random thus putting your eggs in multiple baskets. This method will end up following the market pretty well. But it can be improved on, quite a lot.  
+This index fund will just buy at random and sell at random thus putting your eggs in multiple baskets. This method will end up following the market pretty well. But it can be improved on, quite a lot but it is a great starting point.  
 
 ```python
 import cira
