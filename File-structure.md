@@ -1,6 +1,16 @@
 ## example of the file structure for your project
 
-[cira-boilerplate](https://github.com/cira-group/cira-boilerplate) by [cira group](https://github.com/cira-group)
+[**cira-boilerplate**](https://github.com/cira-group/cira-boilerplate) by [cira group](https://github.com/cira-group)
+
+```bash
+my-project
+├── LICENSE
+├── README.md
+├── requirements.txt
+└── src
+    └── main.py
+```
+
 
 ## cira package filestructsure 
 ```bash
