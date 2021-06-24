@@ -1,3 +1,8 @@
+## example of the file structure for your project
+
+[cira-boilerplate](https://github.com/cira-group/cira-boilerplate) by [cira group](https://github.com/cira-group)
+
+## cira package filestructsure 
 ```bash
 cira
 ├── cira
