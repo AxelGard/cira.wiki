@@ -1,83 +1,201 @@
-
-## Class Portfolio
-
-| def & atr | doc str|
-|----------|--------|
-|  __init__(self) |constructur|
-|  orders | returns a list of all open orders with all defult args |
-|  position | create a list of all owned position |
-|  owned_stock_qty(self, stock) | returns quantity of owned of a stock Stock (obj) |
-|  owned_stocks | returns a list of owned stocks |
-|  sell_list(self, lst) | takes a list of Stocks and sells all stocks in that list |
-|  __repr__(self) | returns equity |
-|  __str__(self) | returns position |
-
-## Class Exchange
-
-| def & atr | doc str|
-|----------|--------|
-| __init__() |self.name = ""|
-| is_open | returns if the exchange is open |
-| assets_raw | returns a list of all available stocks in exchanges list |
-| symbols | returns a list of all symbols |
-| stocks | returns a list of objects Stocks |
-
-## Class Stock 
-
-| def & atr | doc str|
-|----------|--------|
-|     __init__(self, symbol) | make object |
-|     price | returns the current price of given symbol (str) |
-|     value| takes a string sym. Gets and returns the stock value at close |
-|     buy(self, qty int) | buys a stock. Takes int qty and a string sym |
-|     sell(self, qty int) | sells a stock. Takes int qty and a string sym|
-|     order(self, qty int, beh str) | submit order and is a template for order |
-|     is_shortable | checks if stock can be shorted |
-|     can_borrow |check whether the name is currently|
-|     barset(self, limit int) | returns barset for stock for time period lim |
-|     historical_data(self, nr_days=1000) |returns a list of the stocks closing value,|
-|     week_pl_change | Percentage change over a week |
-|     is_tradable | return if the stock can be traded|
-|     position | returns position of stock |
-|     today_plpc | stock today's profit/loss percent |
-|     plpc | stock sym (str) Unrealized profit/loss percentage |
-|     exchange_is_open | returns if exchange is open |
-|     __repr__(self) |returns symbol@price |
-|     __str__(self) |returns symbol|
-|     __eq__(self, other) | stock.price == other_stock.price |
-|     __ne__(self, other) | stock.price != other_stock.price |
-|     __lt__(self, other) | stock.price < other_stock.price |
-|     __le__(self, other) | stock.price <= other_stock.price |
-|     __gt__(self, other) | stock.price > other_stock.price |
-|     __ge__(self, other) | stock.price >= other_stock.price |
-|     __add__(self, other) | stock.price + other_stock.price |
-|     __sub__(self, other) | stock.price - other_stock.price |
-|     __mul__(self, other) | stock.price * other_stock.price |
-|     __truediv__(self, other) | stock.price / other_stock.price |
-|     __floordiv__(self, other) | stock.price // other_stock.price |
-|     __abs__(self) | abselute value of the price |
-|     __int__(self) | int(self.price) |
-|     __float__(self) | float(self.price) |
-|     __round__(self, nDigits) | rounds self.price, with n number of digits |
-
-## Alpaca
-
-| def & atr | doc str|
-|----------|--------|
-| authentication_header() | get's key and returns the key in JSON format |
-| api() | returns object for API |
+# cira/
+## cira/util.py
+**def reformat_position(position)** \
+`reformat position to be float values ` 
 
 
-## Config 
+## cira/__init__.py
 
-| def & atr | doc str|
-|----------|--------|
-| var IS_LOGGING | logging (bool) |
-| var LOG_FILE | path for file to save (str) | 
-| var DEBUG | debug flag (bool) | 
+## cira/exchange.py
+### class Exchange()
+`This is the class instence of the Exchange.         ` \
+`This class is used for interaction with the exchanges, ` \
+`for exampel NYSE. The exchange returns data and list of Stocks. ` 
+
+> **def \_\_init\_\_(self)** \
+> `None` 
+>
+> **@propert** \
+> `returns if exchange is open ` 
+>
+> **def assets_raw(self)** \
+> `returns a list of all avilabel stocks in exchanges list ` 
+>
+> **@propert** \
+> `returns a list of all symbols ` 
+>
+> **@propert** \
+> `returns a list of objects Stocks ` 
+>
+> **@propert** \
+> `gathers all historical data on all stocks, {"sym":[data]} ` 
+>
+
+## cira/alpaca.py
+**def authentication_header()** \
+`get's key and returns key in json format ` 
+
+**def api()** \
+`returns object for api ` 
 
 
-## Util 
-| def & atr | doc str|
-|----------|--------|
-| reformat_position(position) | reformat position to be float values |
+## cira/stock.py
+### class Stock()
+`This is the class instence of a Stock. ` \
+`This class is for interaction of a Stock  ` 
+
+> **def \_\_init\_\_(self, symbol: str)** \
+> `None` 
+>
+> **@propert** \
+> `returns the current price of given symbol (str) ` 
+>
+> **@propert** \
+> `takes a string sym. Gets and returns the stock value at close ` 
+>
+> **def buy(self, qty: int)** \
+> `buys a stock. Takes int qty and a string sym ` 
+>
+> **def sell(self, qty: int)** \
+> `sells a stock. Takes int qty and a string sym` 
+>
+> **def order(self, qty: int, beh: str) -> float** \
+> `submit order and is a template for order ` 
+>
+> **@propert** \
+> `checks if stock can be shorted ` 
+>
+> **@propert** \
+> `check whether the name is currently` \
+`available to short at Alpaca` 
+>
+> **def barset(self, limit: int)** \
+> `returns barset for stock for time period lim ` 
+>
+> **def historical_data(self, nr_days=1000)** \
+> `returns a list of the stocks closing value,` \
+`range of 1 to 1000 days` 
+>
+> **@propert** \
+> `Percentage change over a week ` 
+>
+> **@propert** \
+> `return if the stock can be traded  ` 
+>
+> **@propert** \
+> `returns position of stock ` 
+>
+> **@propert** \
+> `stock today's profit/loss percent ` 
+>
+> **@propert** \
+> `stock sym (str) Unrealized profit/loss percentage ` 
+>
+> **@propert** \
+> `returns if exchange is open ` 
+>
+> **def \_\_repr\_\_(self)** \
+> `None` 
+>
+> **def \_\_str\_\_(self)** \
+> `None` 
+>
+> **def \_\_eq\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_ne\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_lt\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_le\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_gt\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_ge\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_add\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_radd\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_sub\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_rsub\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_mul\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_rmul\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_truediv\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_rdiv\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_floordiv\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_rfloordiv\_\_(self, other)** \
+> `None` 
+>
+> **def \_\_abs\_\_(self)** \
+> `None` 
+>
+> **def \_\_int\_\_(self)** \
+> `None` 
+>
+> **def \_\_float\_\_(self)** \
+> `None` 
+>
+> **def \_\_round\_\_(self, nDigits)** \
+> `None` 
+>
+
+## cira/config.py
+
+## cira/portfolio.py
+### class Portfolio()
+`The class Portfolio, is for ` \
+`interacting with your own protfolio. ` 
+
+> **def \_\_init\_\_(self)** \
+> `None` 
+>
+> **@propert** \
+> `returns a list of all open orders with all diffult args ` 
+>
+> **@propert** \
+> `create a list of all owned position ` 
+>
+> **def owned_stock_qty(self, stock)** \
+> `returns quantity of owned of a stock Stock (obj) ` 
+>
+> **@propert** \
+> `returns a list of owned stocks ` 
+>
+> **def sell_list(self, lst)** \
+> `takes a list of Stocks and sells all stocks in that list ` 
+>
+> **def \_\_repr\_\_(self)** \
+> `None` 
+>
+> **def \_\_str\_\_(self)** \
+> `None` 
+>
+
+## cira/logging.py
+**def format_log_action(act: str, sym: str, qty: int)** \
+`formats info for logging ` 
+
+**def log(log_data)** \
+`writes log data to file ` 
