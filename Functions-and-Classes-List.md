@@ -15,19 +15,19 @@
 > **def \_\_init\_\_(self)** \
 > `None` 
 >
-> **@propert** \
+> **def is_open(self)** \
 > `returns if exchange is open ` 
 >
 > **def assets_raw(self)** \
 > `returns a list of all avilabel stocks in exchanges list ` 
 >
-> **@propert** \
+> **def symbols(self)** \
 > `returns a list of all symbols ` 
 >
-> **@propert** \
+> **def stocks(self)** \
 > `returns a list of objects Stocks ` 
 >
-> **@propert** \
+> **def historical_data(self)** \
 > `gathers all historical data on all stocks, {"sym":[data]} ` 
 >
 
@@ -47,10 +47,10 @@
 > **def \_\_init\_\_(self, symbol: str)** \
 > `None` 
 >
-> **@propert** \
+> **def price(self) -> float** \
 > `returns the current price of given symbol (str) ` 
 >
-> **@propert** \
+> **def value(self) -> float** \
 > `takes a string sym. Gets and returns the stock value at close ` 
 >
 > **def buy(self, qty: int)** \
@@ -62,10 +62,10 @@
 > **def order(self, qty: int, beh: str) -> float** \
 > `submit order and is a template for order ` 
 >
-> **@propert** \
+> **def is_shortable(self) -> bool** \
 > `checks if stock can be shorted ` 
 >
-> **@propert** \
+> **def can_borrow(self) -> bool** \
 > `check whether the name is currently` \
 `available to short at Alpaca` 
 >
@@ -76,22 +76,22 @@
 > `returns a list of the stocks closing value,` \
 `range of 1 to 1000 days` 
 >
-> **@propert** \
+> **def week_pl_change(self)** \
 > `Percentage change over a week ` 
 >
-> **@propert** \
+> **def is_tradable(self)** \
 > `return if the stock can be traded  ` 
 >
-> **@propert** \
+> **def position(self)** \
 > `returns position of stock ` 
 >
-> **@propert** \
+> **def today_plpc(self)** \
 > `stock today's profit/loss percent ` 
 >
-> **@propert** \
+> **def plpc(self)** \
 > `stock sym (str) Unrealized profit/loss percentage ` 
 >
-> **@propert** \
+> **def exchange_is_open(self) -> bool** \
 > `returns if exchange is open ` 
 >
 > **def \_\_repr\_\_(self)** \
@@ -171,16 +171,16 @@
 > **def \_\_init\_\_(self)** \
 > `None` 
 >
-> **@propert** \
+> **def orders(self)** \
 > `returns a list of all open orders with all diffult args ` 
 >
-> **@propert** \
+> **def position(self)** \
 > `create a list of all owned position ` 
 >
 > **def owned_stock_qty(self, stock)** \
 > `returns quantity of owned of a stock Stock (obj) ` 
 >
-> **@propert** \
+> **def owned_stocks(self)** \
 > `returns a list of owned stocks ` 
 >
 > **def sell_list(self, lst)** \
