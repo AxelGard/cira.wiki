@@ -92,3 +92,31 @@ stk = cira.Stock("TSLA")
 while exchange.is_open:
    stk.buy(1)
 ``` 
+### missing functionality in cira?
+If there is some missing functionality in cira but that functionality exists in the alpaca lib. 
+You can directly interact with the alpaca lib through the cira lib by `alpaca.api()`
+```python
+import cira
+cira.alpaca.api().get_clock().is_open
+```  
+
+### logging 
+
+Cira allows for logging your trades, this might be useful for tracking your trades or for tax purposes.
+If you want to enable logging you need to give a path where to save the file, this file and is only local. 
+The trades are saved into a CSV file.
+
+```python
+import cira
+cira.config.IS_LOGGING = True
+cira.config.LOG_FILE = "./log.csv"
+``` 
+
+
+
+
+
+
+
+
+
