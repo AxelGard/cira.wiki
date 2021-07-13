@@ -15,19 +15,23 @@
 > **def \_\_init\_\_(self)** \
 > `None` 
 >
-> **def is_open(self)** \
+> **@property \
+def is_open(self)** \
 > `returns if exchange is open ` 
 >
 > **def assets_raw(self)** \
 > `returns a list of all avilabel stocks in exchanges list ` 
 >
-> **def symbols(self)** \
+> **@property \
+def symbols(self)** \
 > `returns a list of all symbols ` 
 >
-> **def stocks(self)** \
+> **@property \
+def stocks(self)** \
 > `returns a list of objects Stocks ` 
 >
-> **def historical_data(self)** \
+> **@property \
+def historical_data(self)** \
 > `gathers all historical data on all stocks, {"sym":[data]} ` 
 >
 
@@ -47,10 +51,12 @@
 > **def \_\_init\_\_(self, symbol: str)** \
 > `None` 
 >
-> **def price(self) -> float** \
+> **@property \
+def price(self) -> float** \
 > `returns the current price of given symbol (str) ` 
 >
-> **def value(self) -> float** \
+> **@property \
+def value(self) -> float** \
 > `takes a string sym. Gets and returns the stock value at close ` 
 >
 > **def buy(self, qty: int)** \
@@ -62,10 +68,12 @@
 > **def order(self, qty: int, beh: str) -> float** \
 > `submit order and is a template for order ` 
 >
-> **def is_shortable(self) -> bool** \
+> **@property \
+def is_shortable(self) -> bool** \
 > `checks if stock can be shorted ` 
 >
-> **def can_borrow(self) -> bool** \
+> **@property \
+def can_borrow(self) -> bool** \
 > `check whether the name is currently` \
 `available to short at Alpaca` 
 >
@@ -76,22 +84,28 @@
 > `returns a list of the stocks closing value,` \
 `range of 1 to 1000 days` 
 >
-> **def week_pl_change(self)** \
+> **@property \
+def week_pl_change(self)** \
 > `Percentage change over a week ` 
 >
-> **def is_tradable(self)** \
+> **@property \
+def is_tradable(self)** \
 > `return if the stock can be traded  ` 
 >
-> **def position(self)** \
+> **@property \
+def position(self)** \
 > `returns position of stock ` 
 >
-> **def today_plpc(self)** \
+> **@property \
+def today_plpc(self)** \
 > `stock today's profit/loss percent ` 
 >
-> **def plpc(self)** \
+> **@property \
+def plpc(self)** \
 > `stock sym (str) Unrealized profit/loss percentage ` 
 >
-> **def exchange_is_open(self) -> bool** \
+> **@property \
+def exchange_is_open(self) -> bool** \
 > `returns if exchange is open ` 
 >
 > **def \_\_repr\_\_(self)** \
@@ -171,16 +185,19 @@
 > **def \_\_init\_\_(self)** \
 > `None` 
 >
-> **def orders(self)** \
+> **@property \
+def orders(self)** \
 > `returns a list of all open orders with all diffult args ` 
 >
-> **def position(self)** \
+> **@property \
+def position(self)** \
 > `create a list of all owned position ` 
 >
 > **def owned_stock_qty(self, stock)** \
 > `returns quantity of owned of a stock Stock (obj) ` 
 >
-> **def owned_stocks(self)** \
+> **@property \
+def owned_stocks(self)** \
 > `returns a list of owned stocks ` 
 >
 > **def sell_list(self, lst)** \
