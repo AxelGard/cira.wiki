@@ -35,7 +35,7 @@ The API function will check for it the environment variable.
 You can set the variable directly. 
 
 ```python
-cira.alpaca.APCA_API_KEY_ID = "your_pub_key"
-cira.alpaca.APCA_API_SECRET_KEY = "your_private_key"
+cira.auth.APCA_API_KEY_ID = "my key" 
+cira.auth.APCA_API_SECRET_KEY = "my secret key"
 ``` 
 
