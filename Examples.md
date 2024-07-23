@@ -29,6 +29,11 @@ stock.buy(1)
 stock.sell(1)
 ```
 
+## full examples
+
+In [cira examples repository](https://github.com/AxelGard/cira-examples), you can find a bunch of different trading strategies 
+and in [grazing-cira repository](https://github.com/AxelGard/grazing-cira) you can find a production environment for strategies. 
+
 ## simple index fund 
 
 This index fund will just buy at random and sell at random thus putting your eggs in multiple baskets. This method will end up following the market pretty well. But it can be improved on, quite a lot but it is a great starting point.  
