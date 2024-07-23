@@ -97,8 +97,8 @@ If there is some missing functionality in cira but that functionality exists in 
 You can directly interact with the alpaca lib through the cira lib by accessing the alpc_client in both exchange or any of the asset classes. 
 ```python
 import cira
-exchange = cira.Exchange()
-exchange.alpc_client.get_clock().is_open
+cira.alpaca.KEY_FILE = "../mypath/key.json"
+cira.alpaca_utils().get_trading_client().get_clock().is_open
 ```  
 
 ### logging 
