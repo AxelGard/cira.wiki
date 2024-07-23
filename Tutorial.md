@@ -66,8 +66,8 @@ So you can check if the exchange is open or what stocks are available when you u
 import cira
 cira.alpaca.KEY_FILE = "../mypath/key.json"
 exchange = cira.Exchange()
-if exchange.is_open:
-    print(exchange.stocks())
+if exchange.is_open():
+    print(exchange.get_all_stocks())
 ``` 
 
 ### Stock 
@@ -78,8 +78,8 @@ The stock class is for interaction with a single stock, like `TSLA`. So if you w
 import cira
 cira.alpaca.KEY_FILE = "../mypath/key.json"
 exchange = cira.Exchange()
-while exchange.is_open:
-    for stk in exchange.stocks:
+while exchange.is_open():
+    for stk in exchange.get_all_stocks():
         stk.buy(1)
 ``` 
 
@@ -89,15 +89,16 @@ import cira
 cira.alpaca.KEY_FILE = "../mypath/key.json"
 exchange = cira.Exchange()
 stk = cira.Stock("TSLA")
-while exchange.is_open:
+while exchange.is_open():
    stk.buy(1)
 ``` 
 ### missing functionality in cira?
 If there is some missing functionality in cira but that functionality exists in the alpaca lib. 
-You can directly interact with the alpaca lib through the cira lib by `alpaca.api()`
+You can directly interact with the alpaca lib through the cira lib by accessing the alpc_client in both exchange or any of the asset classes. 
 ```python
 import cira
-cira.alpaca.api().get_clock().is_open
+exchange = cira.Exchange()
+exchange.alpc_client.get_clock().is_open
 ```  
 
 ### logging 
